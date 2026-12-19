@@ -1,0 +1,14 @@
+{
+  "name": "unbrowse-authyouragent-repro",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Public repro for bridging Unbrowse local route replay with Auth Your Agent Web Bot Auth vault signing",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "license": "MIT"
+}
